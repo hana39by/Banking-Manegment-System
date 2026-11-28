@@ -83,6 +83,7 @@ Banking-Manegment-System/
 ├── createaccount.c   # Complete source code (246 lines)
 ├── createaccount     # Precompiled binary executable
 ├── .gitignore        # Ignores build outputs (banking, *.o, *.dSYM/) and IDE/OS files
+├── LICENSE           # MIT License
 └── README.md         # Project documentation
 ```
 
@@ -105,3 +106,5 @@ All state lives in memory for the duration of the process inside [`createaccount
 - **Fixed Buffers** — Holder names are capped at 19 characters and transaction logs at `10,000` entries.
 
 ## License
+
+This project is licensed under the [MIT License](https://opensource.org/license/mit).
