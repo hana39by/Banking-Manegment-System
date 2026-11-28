@@ -1,15 +1,26 @@
+<div align="center">
+  
 # Banking Management System
 
-A lightweight, menu-driven console banking application written in standard C. Built with zero external dependencies (`<stdio.h>` only), it demonstrates core C fundamentals—functions, pointers, arrays, input validation, and in-memory state management—through everyday banking operations.
+![Language](https://img.shields.io/badge/Language-C-A8B9CC?style=flat-square&logo=c&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](https://opensource.org/license/mit)
+![Dependencies](https://img.shields.io/badge/Dependencies-None-brightgreen?style=flat-square)
+![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen?style=flat-square)
+
+---
+
+</div>
+
+A lightweight, menu-driven console banking application written in standard C. Built with zero external dependencies (`<stdio.h>` only), it demonstrates core C fundamentals like functions, pointers, arrays, input validation, and in memory state management through everyday banking operations.
 
 ## Features
 
-- **Account Creation** — Registers a single account with a holder name (up to 19 characters), numeric account number, and an initial balance of `0.00`.
-- **Account Details & Balance Inquiry** — Displays the account holder's name, account number, and current balance.
-- **Deposits & Withdrawals** — Validates positive amounts, rejects withdrawals exceeding the current balance, and updates the balance immediately.
-- **Account Name Updates** — Modifies the stored account holder name in place.
-- **Transaction History** — Logs every deposit and withdrawal in memory (up to `10,000` entries) and prints them in chronological order.
-- **Input Guarding** — Clears invalid non-numeric menu entries and restricts operations until an account has been created.
+- **Account Creation** - Registers a single account with a holder name (up to 19 characters), numeric account number, and an initial balance of `0.00`.
+- **Account Details & Balance Inquiry** - Displays the account holder's name, account number, and current balance.
+- **Deposits & Withdrawals** - Validates positive amounts, rejects withdrawals exceeding the current balance, and updates the balance immediately.
+- **Account Name Updates** - Modifies the stored account holder name in place.
+- **Transaction History** - Logs every deposit and withdrawal in memory (up to `10,000` entries) and prints them in chronological order.
+- **Input Guarding** - Clears invalid non-numeric menu entries and restricts operations until an account has been created.
 
 ## Quick Start
 
